@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Moonlit mountain lake at night">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071522"/>
+      <stop offset="0.45" stop-color="#0d2b3a"/>
+      <stop offset="0.72" stop-color="#175263"/>
+      <stop offset="1" stop-color="#2b7a7d"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d5a63"/>
+      <stop offset="0.35" stop-color="#10394a"/>
+      <stop offset="1" stop-color="#06141f"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fdf6d8" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#f7e8b0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f7e8b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonPath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbeec0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fbeec0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="softer" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="620" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#eaf4f2">
+    <circle cx="120" cy="80" r="2.2" opacity="0.8"/><circle cx="300" cy="150" r="1.6" opacity="0.6"/>
+    <circle cx="470" cy="70" r="2" opacity="0.7"/><circle cx="640" cy="130" r="1.5" opacity="0.55"/>
+    <circle cx="820" cy="60" r="2.1" opacity="0.8"/><circle cx="1010" cy="110" r="1.6" opacity="0.6"/>
+    <circle cx="1180" cy="70" r="2.2" opacity="0.75"/><circle cx="1360" cy="140" r="1.5" opacity="0.55"/>
+    <circle cx="1490" cy="80" r="2" opacity="0.7"/><circle cx="210" cy="230" r="1.4" opacity="0.45"/>
+    <circle cx="560" cy="210" r="1.4" opacity="0.4"/><circle cx="1290" cy="220" r="1.4" opacity="0.45"/>
+    <circle cx="920" cy="180" r="1.3" opacity="0.4"/><circle cx="70" cy="320" r="1.3" opacity="0.35"/>
+    <circle cx="1540" cy="300" r="1.3" opacity="0.35"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="800" cy="205" r="170" fill="url(#moonGlow)"/>
+  <circle cx="800" cy="205" r="46" fill="#fdf8e3"/>
+  <circle cx="784" cy="192" r="8" fill="#eee3bb" opacity="0.7"/>
+  <circle cx="816" cy="220" r="6" fill="#eee3bb" opacity="0.6"/>
+  <circle cx="806" cy="186" r="4.5" fill="#eee3bb" opacity="0.55"/>
+
+  <!-- clouds -->
+  <g fill="#dfeeea" filter="url(#softer)" opacity="0.5">
+    <ellipse cx="300" cy="300" rx="300" ry="72"/>
+    <ellipse cx="1300" cy="285" rx="320" ry="80"/>
+    <ellipse cx="800" cy="360" rx="380" ry="64" opacity="0.55"/>
+  </g>
+  <g fill="#f4e9d8" filter="url(#soft)" opacity="0.55">
+    <ellipse cx="240" cy="345" rx="240" ry="52"/>
+    <ellipse cx="1380" cy="335" rx="260" ry="56"/>
+    <ellipse cx="660" cy="300" rx="190" ry="42"/>
+    <ellipse cx="980" cy="305" rx="200" ry="44"/>
+  </g>
+
+  <!-- far mountains -->
+  <path d="M0 620 L180 430 L330 540 L520 400 L700 545 L880 415 L1060 550 L1240 425 L1410 545 L1600 440 L1600 620 Z" fill="#123c40" opacity="0.85"/>
+  <!-- near mountains -->
+  <path d="M0 620 L0 380 L150 480 L300 400 L470 560 L600 620 Z" fill="#0a2626"/>
+  <path d="M1600 620 L1600 370 L1440 485 L1290 395 L1120 560 L1000 620 Z" fill="#0a2626"/>
+  <path d="M430 620 L640 500 L800 575 L960 500 L1170 620 Z" fill="#0e3230"/>
+
+  <!-- lake -->
+  <rect y="620" width="1600" height="280" fill="url(#lake)"/>
+  <polygon points="748,620 852,620 920,900 680,900" fill="url(#moonPath)" opacity="0.55"/>
+  <g stroke="#cfe8dd" stroke-linecap="round" opacity="0.5">
+    <line x1="742" y1="648" x2="858" y2="648" stroke-width="4"/>
+    <line x1="726" y1="684" x2="874" y2="684" stroke-width="4"/>
+    <line x1="712" y1="726" x2="888" y2="726" stroke-width="5"/>
+    <line x1="700" y1="776" x2="900" y2="776" stroke-width="5"/>
+    <line x1="692" y1="832" x2="908" y2="832" stroke-width="6"/>
+  </g>
+  <g stroke="#9fc6bd" stroke-linecap="round" opacity="0.28">
+    <line x1="120" y1="672" x2="330" y2="672" stroke-width="3"/>
+    <line x1="60" y1="730" x2="420" y2="730" stroke-width="3"/>
+    <line x1="1180" y1="680" x2="1460" y2="680" stroke-width="3"/>
+    <line x1="1120" y1="742" x2="1530" y2="742" stroke-width="3"/>
+    <line x1="180" y1="806" x2="520" y2="806" stroke-width="4"/>
+    <line x1="1060" y1="812" x2="1420" y2="812" stroke-width="4"/>
+  </g>
+
+  <!-- shoreline lights -->
+  <g fill="#f6c177">
+    <circle cx="96" cy="612" r="3.4"/><circle cx="150" cy="618" r="2.6"/><circle cx="215" cy="610" r="3"/>
+    <circle cx="1385" cy="611" r="3.2"/><circle cx="1452" cy="617" r="2.6"/><circle cx="1510" cy="610" r="3.4"/>
+    <circle cx="330" cy="616" r="2.2" opacity="0.8"/><circle cx="1270" cy="615" r="2.2" opacity="0.8"/>
+  </g>
+  <g fill="#f6c177" opacity="0.35">
+    <ellipse cx="96" cy="640" rx="4" ry="16"/><ellipse cx="215" cy="638" rx="4" ry="14"/>
+    <ellipse cx="1385" cy="639" rx="4" ry="15"/><ellipse cx="1510" cy="638" rx="4" ry="16"/>
+  </g>
+</svg>
