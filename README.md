@@ -24,8 +24,8 @@ no build step, no framework, just open it and it runs.
 - **Wishlist hearts**, toast notifications, scroll-reveal animations
   (respecting `prefers-reduced-motion`), and a mobile navigation menu.
 - **Accessible** — semantic landmarks, labels, focus rings, and alt text.
-- **One design system** — every page shares `styles.css` (deep maroon and burning red
-  on warm cream, editorial uppercase type; Archivo throughout).
+- **One design system** — every page shares `styles.css` (off-white and pale mint topographic waves, huge black
+  uppercase type, olive apparel photography, sparse red accents; Archivo throughout).
 
 ## Project structure
 
@@ -39,7 +39,9 @@ no build step, no framework, just open it and it runs.
 ├── styles.css          # Design system for all pages
 ├── script.js           # Cart, filters, forms, navigation
 └── assets/
-    ├── hero-person.svg # Hero campaign photo (model in store clothing)
+    ├── model.svg       # Hero model cut-out (olive shell, beanie, goggles)
+    ├── contour.svg     # Topographic wave background
+    ├── hero-person.svg # Red-lit campaign photo (previous theme)
     ├── hero.svg        # Red-lit mountain ridge artwork
     └── favicon.svg
 ```

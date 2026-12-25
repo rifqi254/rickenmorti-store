@@ -228,7 +228,7 @@
         var qty = item.quantity || 1;
         var media = item.image
           ? '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.name) + '">'
-          : '<img src="assets/hero.svg" alt="">';
+          : '<img src="assets/model.svg" alt="">';
         return (
           '<article class="cart-item">' + media +
             '<div class="cart-item-info">' +
