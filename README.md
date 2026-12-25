@@ -24,8 +24,8 @@ no build step, no framework, just open it and it runs.
 - **Wishlist hearts**, toast notifications, scroll-reveal animations
   (respecting `prefers-reduced-motion`), and a mobile navigation menu.
 - **Accessible** — semantic landmarks, labels, focus rings, and alt text.
-- **One design system** — every page shares `styles.css` (forest green,
-  warm stone, amber accent; Fraunces + Plus Jakarta Sans).
+- **One design system** — every page shares `styles.css` (deep maroon and burning red
+  on warm cream, editorial uppercase type; Archivo throughout).
 
 ## Project structure
 
@@ -39,7 +39,7 @@ no build step, no framework, just open it and it runs.
 ├── styles.css          # Design system for all pages
 ├── script.js           # Cart, filters, forms, navigation
 └── assets/
-    ├── hero.svg        # Moonlit mountain-lake hero artwork
+    ├── hero.svg        # Red-lit mountain ridge hero artwork
     └── favicon.svg
 ```
 
