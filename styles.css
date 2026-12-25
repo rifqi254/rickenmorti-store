@@ -1085,3 +1085,7 @@ main {
   background: linear-gradient(180deg, rgba(29, 3, 3, 0.34) 0%, rgba(29, 3, 3, 0.58) 55%, rgba(29, 3, 3, 0.92) 100%);
 }
 .headline-pill { background: linear-gradient(120deg, #8f161c, #e0341f); }
+.hero-bg { object-position: center 30%; }
+@media (max-width: 640px) {
+  .hero-bg { object-position: 40% center; }
+}

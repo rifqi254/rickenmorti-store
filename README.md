@@ -39,7 +39,8 @@ no build step, no framework, just open it and it runs.
 ├── styles.css          # Design system for all pages
 ├── script.js           # Cart, filters, forms, navigation
 └── assets/
-    ├── hero.svg        # Red-lit mountain ridge hero artwork
+    ├── hero-person.svg # Hero campaign photo (model in store clothing)
+    ├── hero.svg        # Red-lit mountain ridge artwork
     └── favicon.svg
 ```
 
